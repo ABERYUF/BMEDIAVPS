@@ -1,0 +1,2 @@
+# BMEDIAVPS
+Free educational VPS
